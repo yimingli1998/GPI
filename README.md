@@ -1,6 +1,8 @@
 # Geometry-Aware Policy Imitation (GPI) 
 
-[📄 Paper](https://arxiv.org/abs/2510.08787) | [🌐 Project Page](https://yimingli1998.github.io/projects/GPI/) | [💻 Code](https://github.com/yimingli1998/GPI) |  [📚 BibTeX](#bibtex)
+**ICLR 2026**
+
+[📄 Paper](https://arxiv.org/abs/2510.08787) | [📝 OpenReview](https://openreview.net/forum?id=ggofj6tyr3) | [🌐 Project Page](https://yimingli1998.github.io/projects/GPI/) | [💻 Code](https://github.com/yimingli1998/GPI) |  [📚 BibTeX](#bibtex)
 
 **Geometry-aware imitation**: GPI treats demonstrations as geometric curves, inducing distance and flow fields that make imitation **simple**, **efficient**, **flexible**, and **interpretable**.
 
@@ -36,6 +38,7 @@ This repository contains the PushT experiments. GPI policies for the other bench
 ```
 gpi/          GPI database, planner, and policy abstractions
 pusht/        PushT datasets, environments, download helpers, evaluation utils
+imgs/         Figures and GIFs used in this README
 scripts/      Entry points for training, policy rollouts, and evaluation
 models/       Default location for datasets and checkpoints (auto-populated)
 results/      Logs and rollout videos produced by evaluation scripts
@@ -121,18 +124,19 @@ Datasets and checkpoints are auto-downloaded to `models/` when absent. Adjust th
 ## Troubleshooting
 
 - **Dependency mismatch**: Version conflicts among `pygame`, `pymunk`, `zarr`, or `gym` can break the simulator. Verify the environment was created from `environment.yml`.
-- **Missing assets**: If downloads fail, clear the partial files in `models/` and re-run the command; the script retries automatically.
+- **Missing assets**: If downloads fail, clear the partial files in `models/` and re-run the command; missing files are downloaded again.
 - **Headless rendering**: Use `--no-live-render` to avoid opening a window on remote servers. Videos will still be written to `results/`.
 
 ## BibTeX
 <a id="bibtex"></a>
 
 ```bibtex
-@misc{GPI,
-Author = {Yiming Li and Nael Darwiche and Amirreza Razmjoo and Sichao Liu and Yilun Du and Auke Ijspeert and Sylvain Calinon},
-Title = {Geometry-aware Policy Imitation},
-Year = {2025},
-Eprint = {arXiv:2510.08787},
+@inproceedings{GPI,
+  title     = {Geometry-aware Policy Imitation},
+  author    = {Li, Yiming and Darwiche, Nael and Razmjoo, Amirreza and Liu, Sichao and Du, Yilun and Ijspeert, Auke and Calinon, Sylvain},
+  booktitle = {The Fourteenth International Conference on Learning Representations},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=ggofj6tyr3}
 }
 ```
 
