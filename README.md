@@ -24,6 +24,13 @@
   </tr>
 </table>
 
+## Other Benchmarks
+
+This repository contains the PushT experiments. GPI policies for the other benchmarks in the paper live in separate repositories:
+
+- [GPI_robomimic](https://github.com/yimingli1998/GPI_robomimic): RoboMimic Lift, Can, and Square tasks.
+- [GPI_adroit](https://github.com/yimingli1998/GPI_adroit): D4RL Adroit Door, Pen, Hammer, and Relocate expert tasks.
+
 ## Repository Layout
 
 ```
